@@ -1,0 +1,285 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delish Restaurant</title>
+  <style>
+    /* Global Styles */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Navbar */
+    header { background: #222; padding: 15px 40px; color: #fff; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+    header h1 { font-size: 24px; }
+    nav ul { list-style: none; display: flex; gap: 20px; }
+    nav li { cursor: pointer; }
+    nav a:hover { color: #ff6347; }
+
+    /* Hero */
+    .hero { background: url('./1/pexels-vincent-ma-janssen-1310777.jpg') center/cover no-repeat; height: 90vh; display: flex; justify-content: center; align-items: center; color: #222320; text-align: center; }
+    .hero h2 { font-size: 48px; margin-bottom: 15px; }
+    .hero p { font-size: 20px; margin-bottom: 20px; }
+    .hero button { padding: 12px 25px; border: none; background: #210c6b; color: #f2f0f5; font-size: 18px; border-radius: 5px; cursor: pointer; }
+    .hero button:hover { background: #e8fc83; color: rgb(25, 25, 24);}
+
+    /* Sections */
+    section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+    h2.section-title { text-align: center; font-size: 32px; margin-bottom: 40px; color: #310f75; }
+
+    /* Menu */
+    .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .menu-item { padding: 20px; border: 1px solid #ddd; border-radius: 10px; text-align: center; background: #fff; transition: 0.3s; }
+    .menu-item:hover { transform: translateY(-5px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    .menu-item img { width: 100%; height: 180px; object-fit: cover; border-radius: 10px; }
+    .menu-item h3 { margin: 15px 0; }
+
+    /* About */
+    .about { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+    .about img { width: 100%; max-width: 500px; border-radius: 10px; }
+    .about-text { flex: 1; }
+
+    /* Contact */
+    form { display: grid; gap: 15px; max-width: 500px; margin: auto; }
+    input, textarea { padding: 12px; border: 1px solid #ccc; border-radius: 5px; }
+    button.submit-btn { background: #240582; color: #fff; padding: 12px; border: none; cursor: pointer; border-radius: 5px; font-size: 18px; }
+    button.submit-btn:hover { background: #e5533d; }
+
+    /* Footer */
+    footer { background: #222; color: #fff; text-align: center; padding: 20px; margin-top: 50px; }
+
+    /* Responsive */
+    @media(max-width:768px){
+      .about { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1><em>TL-Foods</em></h1>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div>
+      <h2><em>Welcome to TL Foods</em></h2>
+      <p>Fine Dining & Exquisite Taste</p>
+      <button onclick="scrollToSection('menu')">View Menu</button>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu">
+    <h2 class="section-title">Our Menu</h2>
+      <h3><em>Enjoy a variety of delicious foods crafted with love and the finest ingredients. 😃</em></h3>
+    </h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="./1/pexels-davegarcia-33432674.jpg" alt="">
+        <h3>1</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./1/pexels-geraldjakeabangan-2689419.jpg" alt="">
+        <h3>2</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./1/pexels-kyleroxas-2122294.jpg" alt="">
+        <h3>3</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./1/pexels-lucasandrade-30992296.jpg" alt="">
+        <h3>4</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./1/pexels-marta-dzedyshko-1042863-2067473.jpg" alt="">
+        <h3>5</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./1/pexels-muffin-1653877.jpg" alt="">
+        <h3>6</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./1/pexels-nano-erdozain-120534369-29149765.jpg" alt="">
+        <h3>7</h3>
+        <p>$12.99</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="./1/pexels-valeriya-33469316.jpg" alt="">
+        <h3>8</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./2/pexels-alisha-mishra-579430-1346347.jpg" alt="">
+        <h3>9</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./2/pexels-andrew-4264049.jpg" alt="">
+        <h3>10</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./2/pexels-avichal-2819088.jpg" alt="">
+        <h3>11</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./2/pexels-brunoscramgnon-1337825.jpg" alt="">
+        <h3>12</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./2/pexels-chevanon-312418.jpg" alt="">
+        <h3>13</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./2/pexels-electra-studio-32883186-30648974.jpg" alt="">
+        <h3>14</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./2/pexels-ezz7-10902846.jpg" alt="">
+        <h3>15</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./2/pexels-isabella-mendes-107313-338713.jpg" alt="">
+        <h3>16</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./2/pexels-leah-newhouse-50725-618915.jpg" alt="">
+        <h3>17</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./2/pexels-pixabay-161440.jpg" alt="">
+        <h3>18</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./2/pexels-rodrigo-ortega-2044210904-31042727.jpg" alt="">
+        <h3>19</h3>
+        <p>$12.99</p>
+      </div>
+      
+      <div class="menu-item">
+        <img src="./2/pexels-roman-odintsov-5061254.jpg" alt="">
+        <h3>20</h3>
+        <p>$12.99</p>
+      </div>
+      <div class="menu-item">
+        <img src="./2/pexels-sbam-30337432.jpg" alt="">
+        <h3>21</h3>
+        <p>$12.99</p>
+      </div>
+      <div class="menu-item">
+        <img src="./2/pexels-sebastian-coman-photography-1598188-3625371.jpg" alt="">
+        <h3>22</h3>
+        <p>$12.99</p>
+      </div>
+      <div class="menu-item">
+        <img src="./2/pexels-shameel-mukkath-3421394-17321327.jpg" alt="">
+        <h3>23</h3>
+        <p>$12.99</p>
+      </div>
+      <div class="menu-item">
+        <img src="./2/pexels-shameel-mukkath-3421394-17321329.jpg" alt="">
+        <h3>24</h3>
+        <p>$12.99</p>
+      </div>
+      <div class="menu-item">
+        <img src="./2/pexels-shameel-mukkath-3421394-17612776.jpg" alt="">
+        <h3>25</h3>
+        <p>$12.99</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="./2/pexels-urianrivera-33490832.jpg" alt="">
+        <h3>26</h3>
+        <p>$12.99</p>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2 class="section-title">About Us</h2>
+    <div class="about">
+      <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80" alt="Restaurant">
+      <div class="about-text">
+        <h3>Our Story</h3>
+        <p>We believe in serving not just food, but experiences. With a blend of authentic recipes, fresh ingredients, and a warm ambiance, we bring joy to your table.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy;<em> 2025 TL-Foods Restaurant.</em> All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Smooth scroll to section
+    function scrollToSection(id){
+      document.getElementById(id).scrollIntoView({behavior: "smooth"});
+    }
+
+    // Contact form handler
+    function submitForm(e){
+      e.preventDefault();
+      alert("Thank you for contacting us! We'll get back to you soon.");
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>
